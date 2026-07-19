@@ -38,4 +38,4 @@ Junior Data Analyst with hands-on experience in Microsoft Excel, Power BI, Pytho
 ### 📫 Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adham-eltawil)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayeltawil@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E00?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.datascienceportfol.io/AdhamEltawil)
+[![Portfolio](https://img.shields.io/badge/Portfolio-255E00?style=for-the-badge&logo=google-chrome&logoColor=white)]([https://www.datascienceportfol.io/AdhamEltawil](https://adham-eltawil.github.io/AdhamEltawil/))
