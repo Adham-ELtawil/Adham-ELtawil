@@ -21,7 +21,7 @@
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,mysql,ts,js,rust,html,css,git,linux,docker&perline=7" alt="Python, C++, MySQL, TypeScript, JavaScript, Rust, HTML, CSS, Git, Linux, Docker">
+  <img src="https://skillicons.dev/icons?i=py,cpp,mysql,rust,html,css,git,linux&perline=7" alt="Python, C++, MySQL, HTML, CSS, Git, Linux">
 </p>
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=0F172A&logo=powerbi&logoColor=black)
@@ -65,13 +65,6 @@
 - **ICPC Contestant (2025)** — competed in ECPCQ solving algorithmic problems in C++
 - **Certifications (per my CV):** Oracle · Cisco Networking Academy · Make · AI Professional Certification — full titles in the CV on request
 
-### 📊 Stats
-
-<p align="center">
-  <img height="170" alt="Adham-ELtawil's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Adham-ELtawil&show_icons=true&hide_border=true&bg_color=0F172A&title_color=7C3AED&icon_color=EC4899&text_color=E2E8F0">
-  <img height="170" alt="Most used languages by Adham-ELtawil" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adham-ELtawil&layout=compact&hide_border=true&bg_color=0F172A&title_color=7C3AED&text_color=E2E8F0">
-</p>
-
 ### 📫 Contact
 
 <p align="center">
@@ -79,7 +72,5 @@
   <a href="mailto:ayeltawil@gmail.com"><img alt="Email: ayeltawil@gmail.com" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/Adham-ELtawil"><img alt="GitHub: Adham-ELtawil" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white"></a>
 </p>
-
-<p align="center"><sub>Giza, Egypt · +20 100 574 6195 · open to teams where I can learn fast and ship real AI features</sub></p>
 
 <img src="assets/divider-wave.svg" alt="" width="100%">
